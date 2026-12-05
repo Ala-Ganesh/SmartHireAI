@@ -1,4 +1,4 @@
-"""A small rule-based assistant that answers questions about Ala Ganesh.
+"""A small rule-based assistant that answers questions about Ganesh Ala.
 
 It is intentionally simple: it matches keywords in the visitor's question and
 returns a prepared answer. It does not call any external AI service, so it
@@ -76,7 +76,7 @@ _RULES = [
     ),
     (
         {"who", "about", "yourself", "ala", "ganesh"},
-        "Ala Ganesh is a Computer Science graduate (Data Science specialization) "
+        "Ganesh Ala is a Computer Science graduate (Data Science specialization) "
         "focused on becoming a Python Full Stack Developer. He builds practical "
         "web applications with Python, Flask, FastAPI, MySQL and modern web "
         "technologies.",

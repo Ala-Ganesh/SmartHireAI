@@ -1,14 +1,14 @@
 {% extends "base.html" %}
 
-{% block title %}Resume | Ala Ganesh{% endblock %}
-{% block description %}Resume of Ala Ganesh, Python Full Stack Developer: education, skills, internship and projects. View it online or download it as a PDF.{% endblock %}
+{% block title %}Resume | Ganesh Ala{% endblock %}
+{% block description %}Resume of Ganesh Ala, Python Full Stack Developer: education, skills, internship and projects. View it online or download it as a PDF.{% endblock %}
 
 {% block content %}
 <section class="section page-top" aria-labelledby="page-title">
     <div class="container medium">
         <header class="section-head">
             <p class="eyebrow">Resume</p>
-            <h1 id="page-title">Ala Ganesh &ndash; Resume</h1>
+            <h1 id="page-title">Ganesh Ala &ndash; Resume</h1>
             <p class="section-intro">Read my resume below. Downloading a copy is optional.</p>
         </header>
 
@@ -23,7 +23,7 @@
         </div>
 
         <div class="pdf-frame">
-            <object data="{{ url_for('resume_file') }}#view=FitH" type="application/pdf" aria-label="Resume of Ala Ganesh (PDF)">
+            <object data="{{ url_for('resume_file') }}#view=FitH" type="application/pdf" aria-label="Resume of Ganesh Ala (PDF)">
                 {# Shown only when the browser cannot display PDFs inside a page (common on phones). #}
                 <div class="pdf-fallback">
                     <p>Your browser cannot show the resume inside this page.</p>

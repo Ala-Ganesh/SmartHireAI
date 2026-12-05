@@ -1,4 +1,4 @@
-"""Ala Ganesh - Python Full Stack Developer portfolio (Flask application).
+"""Ganesh Ala - Python Full Stack Developer portfolio (Flask application).
 
 Run locally:      python app.py
 Run in production: gunicorn app:app   (see Procfile / render.yaml)
@@ -64,7 +64,7 @@ DEV_MODE = os.environ.get("APP_ENV", "production").lower() == "development"
 SITE_URL = (os.environ.get("SITE_URL") or "https://alaganesh-portfolio.onrender.com").rstrip("/")
 
 SITE = {
-    "name": "Ala Ganesh",
+    "name": "Ganesh Ala",
     "role": "Python Full Stack Developer",
     "email": os.environ.get("PUBLIC_CONTACT_EMAIL", "alaganeshnadendla@gmail.com"),
     "github": "https://github.com/Ala-Ganesh",

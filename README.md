@@ -1,4 +1,4 @@
-# Ala Ganesh – Python Full Stack Developer Portfolio
+# Ganesh Ala – Python Full Stack Developer Portfolio
 
 A calm, simple portfolio built with **Flask**. It has light and dark modes, a responsive homepage, project pages, an online resume viewer, a GitHub overview, a simple chat assistant and a secure contact form.
 
